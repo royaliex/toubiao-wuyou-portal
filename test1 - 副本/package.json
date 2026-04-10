@@ -1,0 +1,21 @@
+{
+  "name": "copy-of-copy-of-投标无忧-(bid-worry-free)9900",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "3",
+    "lucide-vue-next": "0.344.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

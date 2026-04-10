@@ -1,0 +1,7 @@
+
+export const ProjectStatus = {
+  ANALYZING: 'ANALYZING',
+  COMPLETED: 'COMPLETED',
+  RISK_HIGH: 'RISK_HIGH',
+  WAITING: 'WAITING',
+};

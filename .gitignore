@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+*.log
+
+# Large files
+*.mp4
+*.mov
+*.avi
+*.wmv
+*.zip
+*.rar
+*.7z
+

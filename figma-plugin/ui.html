@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>投标无忧 UI 生成器</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #ffffff;
+      color: #1a1a1a;
+      padding: 24px;
+      width: 320px;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, #0052D9 0%, #6366F1 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      font-size: 24px;
+    }
+
+    .header h1 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #0a1633;
+      margin-bottom: 4px;
+    }
+
+    .header p {
+      font-size: 12px;
+      color: #64748B;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: #64748B;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+    }
+
+    .page-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .page-item {
+      display: flex;
+      align-items: center;
+      padding: 12px;
+      background: #f8fafc;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .page-item:hover {
+      background: #ebf2ff;
+      border-color: #0052D9;
+    }
+
+    .page-item.selected {
+      background: #0052D9;
+      border-color: #0052D9;
+      color: white;
+    }
+
+    .page-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 12px;
+      font-size: 18px;
+    }
+
+    .page-item:not(.selected) .page-icon {
+      background: white;
+    }
+
+    .page-item.selected .page-icon {
+      background: rgba(255,255,255,0.2);
+    }
+
+    .page-info {
+      flex: 1;
+    }
+
+    .page-name {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .page-desc {
+      font-size: 11px;
+      opacity: 0.7;
+    }
+
+    .checkbox {
+      width: 20px;
+      height: 20px;
+      border: 2px solid currentColor;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-left: 8px;
+      opacity: 0.3;
+    }
+
+    .page-item.selected .checkbox {
+      opacity: 1;
+      background: white;
+      color: #0052D9;
+    }
+
+    .checkbox svg {
+      width: 14px;
+      height: 14px;
+      display: none;
+    }
+
+    .page-item.selected .checkbox svg {
+      display: block;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px 20px;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0052D9 0%, #6366F1 100%);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(0, 82, 217, 0.3);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-secondary {
+      background: #f1f5f9;
+      color: #475569;
+      margin-top: 8px;
+    }
+
+    .btn-secondary:hover {
+      background: #e2e8f0;
+    }
+
+    .progress {
+      display: none;
+      margin-top: 16px;
+      padding: 16px;
+      background: #f8fafc;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .progress.active {
+      display: block;
+    }
+
+    .progress-bar {
+      height: 6px;
+      background: #e2e8f0;
+      border-radius: 3px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #0052D9, #6366F1);
+      border-radius: 3px;
+      transition: width 0.3s ease;
+      width: 0%;
+    }
+
+    .progress-text {
+      font-size: 12px;
+      color: #64748B;
+      text-align: center;
+    }
+
+    .success {
+      display: none;
+      text-align: center;
+      padding: 24px;
+      background: #f0fdf4;
+      border-radius: 12px;
+      border: 1px solid #86efac;
+      margin-top: 16px;
+    }
+
+    .success.active {
+      display: block;
+    }
+
+    .success-icon {
+      width: 48px;
+      height: 48px;
+      background: #22c55e;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      font-size: 24px;
+    }
+
+    .success h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: #166534;
+      margin-bottom: 4px;
+    }
+
+    .success p {
+      font-size: 12px;
+      color: #22c55e;
+    }
+
+    .footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #e5e5e5;
+      text-align: center;
+    }
+
+    .footer p {
+      font-size: 11px;
+      color: #94a3b8;
+    }
+
+    .color-preview {
+      display: flex;
+      gap: 6px;
+      margin-top: 12px;
+      justify-content: center;
+    }
+
+    .color-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 2px solid white;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">🏆</div>
+    <h1>投标无忧 UI 生成器</h1>
+    <p>一键生成高保真设计稿</p>
+    <div class="color-preview">
+      <div class="color-dot" style="background: #0052D9;" title="brandBlue"></div>
+      <div class="color-dot" style="background: #6366F1;" title="brandPurple"></div>
+      <div class="color-dot" style="background: #06B6D4;" title="brandCyan"></div>
+      <div class="color-dot" style="background: #D9A200;" title="winningGold"></div>
+      <div class="color-dot" style="background: #0A1633;" title="darkMode"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">选择要生成的页面</div>
+    <div class="page-list">
+      <div class="page-item selected" data-page="all">
+        <div class="page-icon">📑</div>
+        <div class="page-info">
+          <div class="page-name">生成全部页面</div>
+          <div class="page-desc">首页 + 价格 + 登录 + 用户中心</div>
+        </div>
+        <div class="checkbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+      </div>
+
+      <div class="page-item" data-page="home">
+        <div class="page-icon">🏠</div>
+        <div class="page-info">
+          <div class="page-name">首页 (Home)</div>
+          <div class="page-desc">Hero + 能力 + 案例 + 引导</div>
+        </div>
+        <div class="checkbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+      </div>
+
+      <div class="page-item" data-page="pricing">
+        <div class="page-icon">💎</div>
+        <div class="page-info">
+          <div class="page-name">价格方案 (Pricing)</div>
+          <div class="page-desc">三档套餐 + 功能对比</div>
+        </div>
+        <div class="checkbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+      </div>
+
+      <div class="page-item" data-page="login">
+        <div class="page-icon">🔐</div>
+        <div class="page-info">
+          <div class="page-name">登录页 (Login)</div>
+          <div class="page-desc">深色主题 + 多种登录方式</div>
+        </div>
+        <div class="checkbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+      </div>
+
+      <div class="page-item" data-page="dashboard">
+        <div class="page-icon">📊</div>
+        <div class="page-info">
+          <div class="page-name">用户中心 (Dashboard)</div>
+          <div class="page-desc">侧边栏 + 资产卡片 + 统计</div>
+        </div>
+        <div class="checkbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="btn btn-primary" id="generateBtn">
+    <span>✨</span>
+    <span>开始生成设计稿</span>
+  </button>
+
+  <button class="btn btn-secondary" id="resetBtn">
+    <span>🔄</span>
+    <span>重置选择</span>
+  </button>
+
+  <div class="progress" id="progress">
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-text" id="progressText">准备生成...</div>
+  </div>
+
+  <div class="success" id="success">
+    <div class="success-icon">✓</div>
+    <h3>生成成功!</h3>
+    <p>设计稿已创建到 Figma 画布</p>
+  </div>
+
+  <div class="footer">
+    <p>投标无忧 · AI智能投标决策系统</p>
+  </div>
+
+  <script>
+    let selectedPages = ['all'];
+
+    // 页面选择
+    document.querySelectorAll('.page-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const page = item.dataset.page;
+
+        if (page === 'all') {
+          // 选择全部时，取消其他选择
+          selectedPages = ['all'];
+          document.querySelectorAll('.page-item').forEach(p => p.classList.remove('selected'));
+          item.classList.add('selected');
+        } else {
+          // 选择单个页面
+          if (selectedPages.includes('all')) {
+            selectedPages = [];
+            document.querySelector('.page-item[data-page="all"]').classList.remove('selected');
+          }
+
+          if (selectedPages.includes(page)) {
+            selectedPages = selectedPages.filter(p => p !== page);
+            item.classList.remove('selected');
+          } else {
+            selectedPages.push(page);
+            item.classList.add('selected');
+          }
+
+          // 如果没有选择任何页面，默认选择全部
+          if (selectedPages.length === 0) {
+            selectedPages = ['all'];
+            document.querySelector('.page-item[data-page="all"]').classList.add('selected');
+          }
+        }
+      });
+    });
+
+    // 生成按钮
+    document.getElementById('generateBtn').addEventListener('click', () => {
+      const btn = document.getElementById('generateBtn');
+      const progress = document.getElementById('progress');
+      const progressFill = document.getElementById('progressFill');
+      const progressText = document.getElementById('progressText');
+      const success = document.getElementById('success');
+
+      btn.disabled = true;
+      progress.classList.add('active');
+      success.classList.remove('active');
+
+      // 模拟进度
+      let progressValue = 0;
+      const interval = setInterval(() => {
+        progressValue += Math.random() * 15;
+        if (progressValue > 90) progressValue = 90;
+        progressFill.style.width = progressValue + '%';
+
+        if (progressValue < 30) {
+          progressText.textContent = '正在加载字体...';
+        } else if (progressValue < 60) {
+          progressText.textContent = '正在创建组件...';
+        } else {
+          progressText.textContent = '正在生成页面...';
+        }
+      }, 300);
+
+      // 发送消息给主线程
+      parent.postMessage({
+        pluginMessage: {
+          type: 'generate',
+          pages: selectedPages
+        }
+      }, '*');
+
+      // 监听完成消息
+      window.onmessage = (event) => {
+        const msg = event.data.pluginMessage;
+        if (msg && msg.type === 'complete') {
+          clearInterval(interval);
+          progressFill.style.width = '100%';
+          progressText.textContent = '完成!';
+
+          setTimeout(() => {
+            progress.classList.remove('active');
+            success.classList.add('active');
+            btn.disabled = false;
+          }, 500);
+        }
+      };
+    });
+
+    // 重置按钮
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      selectedPages = ['all'];
+      document.querySelectorAll('.page-item').forEach(p => p.classList.remove('selected'));
+      document.querySelector('.page-item[data-page="all"]').classList.add('selected');
+      document.getElementById('success').classList.remove('active');
+    });
+  </script>
+</body>
+</html>

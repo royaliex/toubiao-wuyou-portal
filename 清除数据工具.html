@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>清除后台数据缓存</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        .status {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .status-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+        .status-item:last-child {
+            border-bottom: none;
+        }
+        .status-label {
+            color: #666;
+            font-weight: 500;
+        }
+        .status-value {
+            color: #333;
+            font-weight: bold;
+        }
+        .button-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        button {
+            flex: 1;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn-danger {
+            background: #ef4444;
+            color: white;
+        }
+        .btn-danger:hover {
+            background: #dc2626;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(239, 68, 68, 0.3);
+        }
+        .btn-success {
+            background: #10b981;
+            color: white;
+        }
+        .btn-success:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+        }
+        .btn-primary {
+            background: #3b82f6;
+            color: white;
+        }
+        .btn-primary:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(59, 130, 246, 0.3);
+        }
+        .message {
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: none;
+        }
+        .message.success {
+            background: #d1fae5;
+            color: #065f46;
+            border: 1px solid #10b981;
+            display: block;
+        }
+        .message.info {
+            background: #dbeafe;
+            color: #1e40af;
+            border: 1px solid #3b82f6;
+            display: block;
+        }
+        .links {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .link-btn {
+            flex: 1;
+            text-align: center;
+            padding: 12px;
+            background: #f3f4f6;
+            color: #374151;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .link-btn:hover {
+            background: #e5e7eb;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔧 后台数据缓存工具</h1>
+        <p class="subtitle">用于清除和初始化后台管理系统的本地数据</p>
+
+        <div id="message" class="message"></div>
+
+        <div class="status">
+            <h3 style="margin-bottom: 15px; color: #333;">📊 当前数据状态</h3>
+            <div class="status-item">
+                <span class="status-label">咨询表单数据</span>
+                <span class="status-value" id="consultCount">-</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">订单数据</span>
+                <span class="status-value" id="orderCount">-</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">管理员登录状态</span>
+                <span class="status-value" id="adminStatus">-</span>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="btn-danger" onclick="clearAll()">
+                🗑️ 清除所有数据
+            </button>
+            <button class="btn-success" onclick="initData()">
+                🔄 初始化数据
+            </button>
+        </div>
+
+        <button class="btn-primary" style="width: 100%;" onclick="checkStatus()">
+            🔍 刷新状态
+        </button>
+
+        <div class="links">
+            <a href="http://localhost:3001/admin/login" class="link-btn" target="_blank">
+                🔐 后台登录
+            </a>
+            <a href="http://localhost:3001/admin/dashboard" class="link-btn" target="_blank">
+                📊 数据总览
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // 检查当前数据状态
+        function checkStatus() {
+            const consultForms = localStorage.getItem('admin_consult_forms');
+            const orders = localStorage.getItem('user_orders');
+            const admin = localStorage.getItem('admin_user');
+
+            let consultCount = 0;
+            let orderCount = 0;
+
+            if (consultForms) {
+                try {
+                    consultCount = JSON.parse(consultForms).length;
+                } catch (e) {}
+            }
+
+            if (orders) {
+                try {
+                    orderCount = JSON.parse(orders).length;
+                } catch (e) {}
+            }
+
+            document.getElementById('consultCount').textContent = consultCount + ' 条';
+            document.getElementById('orderCount').textContent = orderCount + ' 条';
+            document.getElementById('adminStatus').textContent = admin ? '✅ 已登录' : '❌ 未登录';
+
+            showMessage('状态已刷新', 'info');
+        }
+
+        // 清除所有数据
+        function clearAll() {
+            if (!confirm('确定要清除所有本地数据吗？这将删除：\n\n- 所有咨询表单记录\n- 所有订单记录\n- 管理员登录状态\n\n清除后需要重新登录并初始化数据。')) {
+                return;
+            }
+
+            localStorage.removeItem('admin_consult_forms');
+            localStorage.removeItem('user_orders');
+            localStorage.removeItem('admin_user');
+
+            showMessage('✅ 所有数据已清除！请点击"初始化数据"按钮重新生成数据。', 'success');
+            checkStatus();
+        }
+
+        // 初始化数据
+        function initData() {
+            // 初始化咨询表单数据
+            const consultForms = [];
+            const sources = ['home', 'pricing', 'private_deployment'];
+            const sourceLabels = { home: '首页', pricing: '价格方案', private_deployment: '私有化部署' };
+            const companies = ['某建筑集团', '某科技公司', '某国企单位', '某省建投', '某研究院'];
+            const names = ['张经理', '李总监', '王主任', '刘总', '陈经理'];
+
+            for (let i = 0; i < 15; i++) {
+                const hoursAgo = Math.floor(Math.random() * 48);
+                const submittedAt = new Date(Date.now() - hoursAgo * 60 * 60 * 1000);
+                const isProcessed = Math.random() > 0.4;
+                const source = sources[Math.floor(Math.random() * sources.length)];
+
+                consultForms.push({
+                    id: `form_${Date.now()}_${i}_${Math.random().toString(36).substr(2, 9)}`,
+                    source,
+                    sourceLabel: sourceLabels[source],
+                    company: companies[Math.floor(Math.random() * companies.length)],
+                    name: names[Math.floor(Math.random() * names.length)],
+                    phone: `138${Math.floor(Math.random() * 100000000).toString().padStart(8, '0')}`,
+                    ip: `192.168.${Math.floor(Math.random() * 255)}.${Math.floor(Math.random() * 255)}`,
+                    userEmail: Math.random() > 0.5 ? `user${i}@example.com` : undefined,
+                    userId: Math.random() > 0.5 ? `user_${i}` : undefined,
+                    submittedAt: submittedAt.toISOString(),
+                    isProcessed,
+                    processedAt: isProcessed ? new Date(submittedAt.getTime() + 2 * 60 * 60 * 1000).toISOString() : undefined,
+                    processedBy: isProcessed ? '管理员' : undefined,
+                    note: isProcessed ? '已电话联系' : undefined,
+                    isOverdue: !isProcessed && hoursAgo > 4
+                });
+            }
+
+            consultForms.sort((a, b) => new Date(b.submittedAt).getTime() - new Date(a.submittedAt).getTime());
+            localStorage.setItem('admin_consult_forms', JSON.stringify(consultForms));
+
+            // 初始化订单数据
+            const now = new Date();
+            const orders = [
+                {
+                    id: Date.now() - 1000,
+                    createdAt: now.toISOString(),
+                    orderNo: `ORD${Date.now()}001`,
+                    planType: 'enterprise',
+                    title: '企业年费会员',
+                    amount: '25000',
+                    status: '已支付',
+                    expireAt: new Date(now.getTime() + 365 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
+                    validity: '1年'
+                },
+                {
+                    id: Date.now() - 2000,
+                    createdAt: now.toISOString(),
+                    orderNo: `ORD${Date.now()}002`,
+                    planType: 'discount',
+                    title: '马年特惠套餐（20次）',
+                    amount: '399',
+                    status: '已支付',
+                    expireAt: new Date(now.getTime() + 30 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
+                    validity: '30天'
+                },
+                {
+                    id: Date.now() - 3000,
+                    createdAt: new Date(now.getTime() - 24 * 60 * 60 * 1000).toISOString(),
+                    orderNo: `ORD${Date.now()}003`,
+                    planType: 'single',
+                    title: '单次清标体验',
+                    amount: '600',
+                    status: '已支付',
+                    validity: '单次'
+                },
+                {
+                    id: Date.now() - 4000,
+                    createdAt: new Date(now.getTime() - 2 * 24 * 60 * 60 * 1000).toISOString(),
+                    orderNo: `ORD${Date.now()}004`,
+                    planType: 'enterprise',
+                    title: '企业年费会员',
+                    amount: '25000',
+                    status: '待支付',
+                    validity: '1年'
+                },
+                {
+                    id: Date.now() - 5000,
+                    createdAt: new Date(now.getTime() - 3 * 24 * 60 * 60 * 1000).toISOString(),
+                    orderNo: `ORD${Date.now()}005`,
+                    planType: 'discount',
+                    title: '马年特惠套餐（20次）',
+                    amount: '399',
+                    status: '已支付',
+                    expireAt: new Date(now.getTime() + 30 * 24 * 60 * 60 * 1000).toISOString().split('T')[0],
+                    validity: '30天'
+                }
+            ];
+
+            localStorage.setItem('user_orders', JSON.stringify(orders));
+
+            showMessage('✅ 数据初始化成功！\n\n已生成：\n- 15条咨询表单记录\n- 5条订单记录（今日收入 ¥25,399）\n\n请刷新后台页面查看数据。', 'success');
+            checkStatus();
+        }
+
+        // 显示消息
+        function showMessage(text, type) {
+            const messageEl = document.getElementById('message');
+            messageEl.textContent = text;
+            messageEl.className = 'message ' + type;
+            
+            setTimeout(() => {
+                if (type === 'info') {
+                    messageEl.style.display = 'none';
+                }
+            }, 3000);
+        }
+
+        // 页面加载时检查状态
+        checkStatus();
+    </script>
+</body>
+</html>

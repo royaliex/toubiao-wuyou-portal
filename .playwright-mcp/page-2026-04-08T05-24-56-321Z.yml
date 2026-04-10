@@ -1,0 +1,597 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e14]:
+        - img [ref=e16]
+        - generic [ref=e18]:
+          - generic [ref=e19]:
+            - heading "全网最强 AI 编标功能 · 即将上线" [level=2] [ref=e20]:
+              - generic [ref=e21]: 全网最强
+              - generic [ref=e23]: AI 编标功能 · 即将上线
+            - generic [ref=e24]: 敬请期待
+          - paragraph [ref=e25]:
+            - img [ref=e26]
+            - generic [ref=e28]: 智能分析 · 一键生成 · 精准匹配 · 扫码关注获取最新动态
+      - generic [ref=e37]:
+        - generic [ref=e38] [cursor=pointer]:
+          - generic [ref=e41]: 🎊
+          - generic [ref=e42]:
+            - generic [ref=e43]:
+              - heading "🎊 新春特惠 · 新用户专享" [level=2] [ref=e44]:
+                - generic [ref=e45]: 🎊
+                - generic [ref=e46]: 新春特惠 · 新用户专享
+              - generic [ref=e47]: 限时1折
+              - generic [ref=e48]: 新人专属
+            - paragraph [ref=e49]:
+              - img [ref=e50]
+              - generic [ref=e52]: 9.9元抢购10次项目额度 · 活动时间：3月2日-3月9日 · 新用户专享
+        - button "立即抢购" [ref=e54] [cursor=pointer]:
+          - img [ref=e55]
+          - generic [ref=e57]: 立即抢购
+          - img [ref=e58]
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e73]: 🧧
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - heading "老用户福利 · 推荐有礼" [level=2] [ref=e76]:
+                - generic [ref=e77]: 老用户福利 · 推荐有礼
+              - generic [ref=e78]: 推荐得奖励
+            - paragraph [ref=e79]:
+              - img [ref=e80]
+              - generic [ref=e82]: 推荐新用户支付9.9元限时特惠，您获赠2次使用额度 · 推荐越多赚越多 · 活动时间同步为3月2日-3月9日
+        - button "联系销售" [ref=e84] [cursor=pointer]:
+          - img [ref=e85]
+          - generic [ref=e88]: 联系销售
+          - img [ref=e89]
+    - button "上一个" [ref=e92] [cursor=pointer]:
+      - img [ref=e93]
+    - button "下一个" [ref=e95] [cursor=pointer]:
+      - img [ref=e96]
+    - generic [ref=e98]:
+      - button "切换到横幅1" [ref=e99] [cursor=pointer]
+      - button "切换到横幅2" [ref=e100] [cursor=pointer]
+      - button "切换到横幅3" [ref=e101] [cursor=pointer]
+    - button "关闭" [ref=e102] [cursor=pointer]:
+      - img [ref=e103]
+  - generic [ref=e106]:
+    - navigation [ref=e107]:
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - link "投标无忧 投标无忧" [ref=e110] [cursor=pointer]:
+            - /url: /
+            - img "投标无忧" [ref=e111]
+            - generic [ref=e112]: 投标无忧
+          - generic [ref=e113]:
+            - img [ref=e114]
+            - generic [ref=e116]:
+              - text: 北京大学软件工程
+              - text: 国家工程研究中心
+        - generic [ref=e117]:
+          - button "登录" [ref=e118] [cursor=pointer]
+          - button "免费试用" [ref=e119] [cursor=pointer]
+          - button [ref=e120] [cursor=pointer]:
+            - img [ref=e121]
+    - generic [ref=e130]:
+      - generic [ref=e133]: AI 智能投标决策系统
+      - heading "每一次投标 都不容有失" [level=1] [ref=e134]:
+        - text: 每一次投标
+        - text: 都不容有失
+      - paragraph [ref=e135]: 集"合规体检、风险清洗、报价策略"于一体的智能投标决策系统，让每一份标书都经得起检验
+      - generic [ref=e136]:
+        - button "免费试用" [ref=e137] [cursor=pointer]:
+          - generic [ref=e139]:
+            - generic [ref=e140]: 免费试用
+            - img [ref=e141]
+        - button "查看演示" [ref=e143] [cursor=pointer]:
+          - generic [ref=e144]:
+            - img [ref=e145]
+            - generic [ref=e148]: 查看演示
+      - generic [ref=e149]:
+        - generic [ref=e150]:
+          - img [ref=e151]
+          - generic [ref=e154]: 无需安装
+        - generic [ref=e155]:
+          - img [ref=e156]
+          - generic [ref=e159]: 数据安全
+        - generic [ref=e160]:
+          - img [ref=e161]
+          - generic [ref=e164]: 全天候在线支持
+    - generic [ref=e167]:
+      - generic [ref=e168]:
+        - generic [ref=e169]:
+          - img "中宏安科技" [ref=e170]
+          - heading "北京中宏安科技发展有限公司" [level=2] [ref=e171]
+        - paragraph [ref=e172]: 成立于2013年，专注于为咨询行业和政企客户提供业务场景AI智能体库、专业业务数据库、专业工具库、专业人才库等产品矩阵的科技型企业，以数字化智能工具与数据服务助力客户在智能时代实现能力升级与价值增长。
+      - generic [ref=e173]:
+        - generic [ref=e174]:
+          - generic [ref=e175]: 10+
+          - generic [ref=e176]: 年行业深耕
+          - generic [ref=e177]: 深耕审计、财评、招投标领域
+        - generic [ref=e178]:
+          - generic [ref=e179]: 1万+
+          - generic [ref=e180]: 服务客户
+          - generic [ref=e181]: 覆盖政企、国企、会计师事务所
+        - generic [ref=e182]:
+          - generic [ref=e183]: 24万+
+          - generic [ref=e184]: 项目数据
+          - generic [ref=e185]: 海量行业数据沉淀与智能建模
+    - generic [ref=e186]:
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - img [ref=e190]
+          - generic [ref=e193]: 权威背书
+        - heading "值得信赖的合作伙伴" [level=2] [ref=e194]
+        - paragraph [ref=e195]: 多方权威认可，品质有保障
+      - generic [ref=e197]:
+        - generic [ref=e199]:
+          - generic [ref=e200]:
+            - generic [ref=e201]: 张
+            - generic [ref=e202]:
+              - generic [ref=e203]:
+                - heading "张总" [level=4] [ref=e204]
+                - generic [ref=e205]: 战略合作
+              - generic [ref=e206]: 某大型建筑集团 · 副总裁
+          - paragraph [ref=e207]: "\"投标无忧帮助我们实现了投标流程的全面数字化升级，中标率提升了30%以上。\""
+        - generic [ref=e209]:
+          - generic [ref=e210]:
+            - generic [ref=e211]: 李
+            - generic [ref=e212]:
+              - generic [ref=e213]:
+                - heading "李院长" [level=4] [ref=e214]
+                - generic [ref=e215]: 行业伙伴
+              - generic [ref=e216]: 某省级审计事务所 · 所长
+          - paragraph [ref=e217]: "\"中宏安的AI智能体库彻底改变了我们的工作方式，效率提升显著，强烈推荐。\""
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - generic [ref=e221]: 王
+            - generic [ref=e222]:
+              - generic [ref=e223]:
+                - heading "王处长" [level=4] [ref=e224]
+                - generic [ref=e225]: 政府合作
+              - generic [ref=e226]: 某省财政厅 · 采购处
+          - paragraph [ref=e227]: "\"系统的合规性检测能力非常强，有效降低了项目风险，值得信赖的技术伙伴。\""
+        - generic [ref=e229]:
+          - generic [ref=e230]:
+            - generic [ref=e231]: 赵
+            - generic [ref=e232]:
+              - generic [ref=e233]:
+                - heading "赵博士" [level=4] [ref=e234]
+                - generic [ref=e235]: 学术合作
+              - generic [ref=e236]: 某知名高校 · 数据科学系
+          - paragraph [ref=e237]: "\"中宏安的数据建模和AI技术在行业内处于领先水平，学术与产业的完美结合。\""
+        - generic [ref=e239]:
+          - generic [ref=e240]:
+            - generic [ref=e241]: 刘
+            - generic [ref=e242]:
+              - generic [ref=e243]:
+                - heading "刘总监" [level=4] [ref=e244]
+                - generic [ref=e245]: 核心客户
+              - generic [ref=e246]: 某省建投集团 · 招采中心
+          - paragraph [ref=e247]: "\"废标条款智能识别帮我们避免了多次重大损失，投资回报率远超预期。\""
+        - generic [ref=e249]:
+          - generic [ref=e250]:
+            - generic [ref=e251]: 陈
+            - generic [ref=e252]:
+              - generic [ref=e253]:
+                - heading "陈主任" [level=4] [ref=e254]
+                - generic [ref=e255]: 长期合作
+              - generic [ref=e256]: 某央企集团 · 合规部
+          - paragraph [ref=e257]: "\"私有化部署方案完美满足了数据安全合规要求，系统运行稳定高效。\""
+        - generic [ref=e259]:
+          - generic [ref=e260]:
+            - generic [ref=e261]: 张
+            - generic [ref=e262]:
+              - generic [ref=e263]:
+                - heading "张总" [level=4] [ref=e264]
+                - generic [ref=e265]: 战略合作
+              - generic [ref=e266]: 某大型建筑集团 · 副总裁
+          - paragraph [ref=e267]: "\"投标无忧帮助我们实现了投标流程的全面数字化升级，中标率提升了30%以上。\""
+        - generic [ref=e269]:
+          - generic [ref=e270]:
+            - generic [ref=e271]: 李
+            - generic [ref=e272]:
+              - generic [ref=e273]:
+                - heading "李院长" [level=4] [ref=e274]
+                - generic [ref=e275]: 行业伙伴
+              - generic [ref=e276]: 某省级审计事务所 · 所长
+          - paragraph [ref=e277]: "\"中宏安的AI智能体库彻底改变了我们的工作方式，效率提升显著，强烈推荐。\""
+        - generic [ref=e279]:
+          - generic [ref=e280]:
+            - generic [ref=e281]: 王
+            - generic [ref=e282]:
+              - generic [ref=e283]:
+                - heading "王处长" [level=4] [ref=e284]
+                - generic [ref=e285]: 政府合作
+              - generic [ref=e286]: 某省财政厅 · 采购处
+          - paragraph [ref=e287]: "\"系统的合规性检测能力非常强，有效降低了项目风险，值得信赖的技术伙伴。\""
+        - generic [ref=e289]:
+          - generic [ref=e290]:
+            - generic [ref=e291]: 赵
+            - generic [ref=e292]:
+              - generic [ref=e293]:
+                - heading "赵博士" [level=4] [ref=e294]
+                - generic [ref=e295]: 学术合作
+              - generic [ref=e296]: 某知名高校 · 数据科学系
+          - paragraph [ref=e297]: "\"中宏安的数据建模和AI技术在行业内处于领先水平，学术与产业的完美结合。\""
+        - generic [ref=e299]:
+          - generic [ref=e300]:
+            - generic [ref=e301]: 刘
+            - generic [ref=e302]:
+              - generic [ref=e303]:
+                - heading "刘总监" [level=4] [ref=e304]
+                - generic [ref=e305]: 核心客户
+              - generic [ref=e306]: 某省建投集团 · 招采中心
+          - paragraph [ref=e307]: "\"废标条款智能识别帮我们避免了多次重大损失，投资回报率远超预期。\""
+        - generic [ref=e309]:
+          - generic [ref=e310]:
+            - generic [ref=e311]: 陈
+            - generic [ref=e312]:
+              - generic [ref=e313]:
+                - heading "陈主任" [level=4] [ref=e314]
+                - generic [ref=e315]: 长期合作
+              - generic [ref=e316]: 某央企集团 · 合规部
+          - paragraph [ref=e317]: "\"私有化部署方案完美满足了数据安全合规要求，系统运行稳定高效。\""
+    - generic [ref=e320]:
+      - generic [ref=e321]:
+        - generic [ref=e323]: 核心能力
+        - heading "全流程智能投标 解决方案" [level=2] [ref=e324]
+        - paragraph [ref=e325]: 从标书解析到风险检测，从报价策略到合规审查，AI 全程护航
+      - generic [ref=e326]:
+        - generic [ref=e327]:
+          - generic [ref=e328]:
+            - img [ref=e330]
+            - generic [ref=e332]: 核心功能
+          - heading "智能标书体检" [level=3] [ref=e333]
+          - paragraph [ref=e334]: AI 自动识别废标条款、合规性问题、评分风险点，3分钟完成全面扫描
+          - generic [ref=e335]:
+            - generic [ref=e336]:
+              - img [ref=e338]
+              - generic [ref=e340]: 废标条款智能识别
+            - generic [ref=e341]:
+              - img [ref=e343]
+              - generic [ref=e345]: 合规性自动审查
+            - generic [ref=e346]:
+              - img [ref=e348]
+              - generic [ref=e350]: 评分优化建议
+          - generic [ref=e351]:
+            - generic [ref=e352]: 平均检测时间
+            - generic [ref=e353]: 3分钟
+        - generic [ref=e354]:
+          - img [ref=e356]
+          - heading "LLM 条款分析" [level=3] [ref=e358]
+          - paragraph [ref=e359]: 大语言模型深度理解招标文件，精准定位风险条款
+          - generic [ref=e360]: GPT-4 驱动
+        - generic [ref=e361]:
+          - img [ref=e363]
+          - heading "智能报价" [level=3] [ref=e365]
+          - paragraph [ref=e366]: 基于历史数据和市场分析，给出最优报价策略
+          - generic [ref=e367]: 数据驱动
+        - generic [ref=e368]:
+          - img [ref=e370]
+          - heading "合规检测" [level=3] [ref=e373]
+          - paragraph [ref=e374]: 自动对标国家法规和行业标准，确保万无一失
+          - generic [ref=e375]: 100% 准确
+        - generic [ref=e376]:
+          - img [ref=e378]
+          - heading "版本追踪" [level=3] [ref=e381]
+          - paragraph [ref=e382]: 完整记录每次修改，随时回溯历史版本
+          - generic [ref=e383]: Git 级别
+    - generic [ref=e388]:
+      - generic [ref=e389]:
+        - generic [ref=e390]: 0%
+        - generic [ref=e391]: 准确率
+      - generic [ref=e392]:
+        - generic [ref=e393]: 0分钟
+        - generic [ref=e394]: 平均检测
+      - generic [ref=e395]:
+        - generic [ref=e396]: 0万+
+        - generic [ref=e397]: 服务项目
+      - generic [ref=e398]:
+        - generic [ref=e399]: 0×24h
+        - generic [ref=e400]: 全天候服务
+    - generic [ref=e401]:
+      - generic [ref=e403]:
+        - generic [ref=e405]: 客户案例
+        - heading "他们都在使用 投标无忧" [level=2] [ref=e406]
+      - generic [ref=e408]:
+        - generic [ref=e410]:
+          - generic [ref=e411]:
+            - img "某大型建筑公司" [ref=e412]
+            - generic [ref=e413]: 中标率 +30%
+          - generic [ref=e414]:
+            - generic [ref=e415]:
+              - generic [ref=e416]: 某
+              - generic [ref=e417]:
+                - generic [ref=e418]: 张经理
+                - generic [ref=e419]: 某大型建筑公司
+            - paragraph [ref=e420]: "\"使用投标无忧后，我们的中标率提升了30%，废标风险降为0。AI分析非常专业，节省了大量人工审查时间。\""
+        - generic [ref=e422]:
+          - generic [ref=e423]:
+            - img "某科技集团" [ref=e424]
+            - generic [ref=e425]: 效率 +50%
+          - generic [ref=e426]:
+            - generic [ref=e427]:
+              - generic [ref=e428]: 某
+              - generic [ref=e429]:
+                - generic [ref=e430]: 李总监
+                - generic [ref=e431]: 某科技集团
+            - paragraph [ref=e432]: "\"LLM条款分析功能太强大了，能精准识别出人工容易忽略的风险点。团队效率提升了50%以上。\""
+        - generic [ref=e434]:
+          - generic [ref=e435]:
+            - img "某国企单位" [ref=e436]
+            - generic [ref=e437]: 废标风险 0
+          - generic [ref=e438]:
+            - generic [ref=e439]:
+              - generic [ref=e440]: 某
+              - generic [ref=e441]:
+                - generic [ref=e442]: 王主任
+                - generic [ref=e443]: 某国企单位
+            - paragraph [ref=e444]: "\"私有化部署版本非常适合我们，数据安全有保障，系统稳定性也很好。客服响应速度快。\""
+        - generic [ref=e446]:
+          - generic [ref=e447]:
+            - img "某省交通设计院" [ref=e448]
+            - generic [ref=e449]: 审查时间 -95%
+          - generic [ref=e450]:
+            - generic [ref=e451]:
+              - generic [ref=e452]: 某
+              - generic [ref=e453]:
+                - generic [ref=e454]: 赵总工
+                - generic [ref=e455]: 某省交通设计院
+            - paragraph [ref=e456]: "\"以前每次投标要3个人审查2天，现在AI 3分钟出报告，准确率比人工更高，团队可以聚焦方案本身。\""
+        - generic [ref=e458]:
+          - generic [ref=e459]:
+            - img "某市政工程公司" [ref=e460]
+            - generic [ref=e461]: 挽回损失 ¥100w+
+          - generic [ref=e462]:
+            - generic [ref=e463]:
+              - generic [ref=e464]: 某
+              - generic [ref=e465]:
+                - generic [ref=e466]: 孙部长
+                - generic [ref=e467]: 某市政工程公司
+            - paragraph [ref=e468]: "\"系统提前预警了资质过期问题，帮我们避免了一次重大废标事故，仅这一次就挽回了百万级损失。\""
+        - generic [ref=e470]:
+          - generic [ref=e471]:
+            - img "某咨询事务所" [ref=e472]
+            - generic [ref=e473]: 价格竞争力 +25%
+          - generic [ref=e474]:
+            - generic [ref=e475]:
+              - generic [ref=e476]: 某
+              - generic [ref=e477]:
+                - generic [ref=e478]: 周经理
+                - generic [ref=e479]: 某咨询事务所
+            - paragraph [ref=e480]: "\"智能报价策略功能帮助我们在多个项目中拿到了最优价格分，性价比非常高。\""
+        - generic [ref=e482]:
+          - generic [ref=e483]:
+            - img "某大型建筑公司" [ref=e484]
+            - generic [ref=e485]: 中标率 +30%
+          - generic [ref=e486]:
+            - generic [ref=e487]:
+              - generic [ref=e488]: 某
+              - generic [ref=e489]:
+                - generic [ref=e490]: 张经理
+                - generic [ref=e491]: 某大型建筑公司
+            - paragraph [ref=e492]: "\"使用投标无忧后，我们的中标率提升了30%，废标风险降为0。AI分析非常专业，节省了大量人工审查时间。\""
+        - generic [ref=e494]:
+          - generic [ref=e495]:
+            - img "某科技集团" [ref=e496]
+            - generic [ref=e497]: 效率 +50%
+          - generic [ref=e498]:
+            - generic [ref=e499]:
+              - generic [ref=e500]: 某
+              - generic [ref=e501]:
+                - generic [ref=e502]: 李总监
+                - generic [ref=e503]: 某科技集团
+            - paragraph [ref=e504]: "\"LLM条款分析功能太强大了，能精准识别出人工容易忽略的风险点。团队效率提升了50%以上。\""
+        - generic [ref=e506]:
+          - generic [ref=e507]:
+            - img "某国企单位" [ref=e508]
+            - generic [ref=e509]: 废标风险 0
+          - generic [ref=e510]:
+            - generic [ref=e511]:
+              - generic [ref=e512]: 某
+              - generic [ref=e513]:
+                - generic [ref=e514]: 王主任
+                - generic [ref=e515]: 某国企单位
+            - paragraph [ref=e516]: "\"私有化部署版本非常适合我们，数据安全有保障，系统稳定性也很好。客服响应速度快。\""
+        - generic [ref=e518]:
+          - generic [ref=e519]:
+            - img "某省交通设计院" [ref=e520]
+            - generic [ref=e521]: 审查时间 -95%
+          - generic [ref=e522]:
+            - generic [ref=e523]:
+              - generic [ref=e524]: 某
+              - generic [ref=e525]:
+                - generic [ref=e526]: 赵总工
+                - generic [ref=e527]: 某省交通设计院
+            - paragraph [ref=e528]: "\"以前每次投标要3个人审查2天，现在AI 3分钟出报告，准确率比人工更高，团队可以聚焦方案本身。\""
+        - generic [ref=e530]:
+          - generic [ref=e531]:
+            - img "某市政工程公司" [ref=e532]
+            - generic [ref=e533]: 挽回损失 ¥100w+
+          - generic [ref=e534]:
+            - generic [ref=e535]:
+              - generic [ref=e536]: 某
+              - generic [ref=e537]:
+                - generic [ref=e538]: 孙部长
+                - generic [ref=e539]: 某市政工程公司
+            - paragraph [ref=e540]: "\"系统提前预警了资质过期问题，帮我们避免了一次重大废标事故，仅这一次就挽回了百万级损失。\""
+        - generic [ref=e542]:
+          - generic [ref=e543]:
+            - img "某咨询事务所" [ref=e544]
+            - generic [ref=e545]: 价格竞争力 +25%
+          - generic [ref=e546]:
+            - generic [ref=e547]:
+              - generic [ref=e548]: 某
+              - generic [ref=e549]:
+                - generic [ref=e550]: 周经理
+                - generic [ref=e551]: 某咨询事务所
+            - paragraph [ref=e552]: "\"智能报价策略功能帮助我们在多个项目中拿到了最优价格分，性价比非常高。\""
+      - link "查看全部案例" [ref=e554] [cursor=pointer]:
+        - /url: /cases
+        - text: 查看全部案例
+        - img [ref=e555]
+    - generic [ref=e558]:
+      - generic [ref=e559]:
+        - heading "三步开始使用" [level=2] [ref=e560]
+        - paragraph [ref=e561]: 简单三步，即刻体验 AI 投标体检
+      - generic [ref=e562]:
+        - generic [ref=e563]:
+          - img [ref=e566]
+          - generic [ref=e569]: STEP 1
+          - heading "注册账号" [level=3] [ref=e570]
+          - paragraph [ref=e571]: 填写基本信息完成注册，即可获得免费试用额度
+        - generic [ref=e572]:
+          - img [ref=e575]
+          - generic [ref=e578]: STEP 2
+          - heading "上传标书" [level=3] [ref=e579]
+          - paragraph [ref=e580]: 上传招标文件和投标文件，系统自动解析识别
+        - generic [ref=e581]:
+          - img [ref=e583]
+          - generic [ref=e587]: STEP 3
+          - heading "获取报告" [level=3] [ref=e588]
+          - paragraph [ref=e589]: 3分钟内获得AI智能体检报告，含风险提示和优化建议
+      - generic [ref=e591]:
+        - img [ref=e592]
+        - generic [ref=e594]: 全程有专属顾问指导，如需帮助请联系
+        - generic [ref=e595]: 400-031-3366 / 13263283881（周先生）
+    - generic [ref=e597]:
+      - generic [ref=e598]:
+        - heading "随时联系我们" [level=2] [ref=e599]
+        - paragraph [ref=e600]: 多种方式，快速对接
+      - generic [ref=e601]:
+        - generic [ref=e602]:
+          - img [ref=e604]
+          - generic [ref=e606]: 咨询电话
+          - generic [ref=e607]: 400-031-3366 / 13263283881
+        - generic [ref=e608]:
+          - img [ref=e610]
+          - generic [ref=e612]: 联系人
+          - generic [ref=e613]: 13263283881（周先生）
+        - generic [ref=e614]:
+          - img [ref=e616]
+          - generic [ref=e619]: 商务邮箱
+          - generic [ref=e620]: stevenzhou0321@163.com
+        - generic [ref=e621]:
+          - img [ref=e623]
+          - generic [ref=e626]: 公司总部
+          - generic [ref=e627]: 北京市丰台区南苑路5号
+      - generic [ref=e628]:
+        - generic [ref=e629]:
+          - img "微信公众号" [ref=e630]
+          - generic [ref=e631]: 公司公众号
+          - generic [ref=e632]: 扫码关注获取行业资讯
+        - generic [ref=e633]:
+          - img "企业微信" [ref=e634]
+          - generic [ref=e635]: 企业微信
+          - generic [ref=e636]: 扫码添加专属顾问
+    - generic [ref=e641]:
+      - heading "准备好提升 中标率了吗？" [level=2] [ref=e642]:
+        - text: 准备好提升
+        - text: 中标率了吗？
+      - paragraph [ref=e643]: 立即开始使用投标无忧，让 AI 成为您的投标专家
+      - generic [ref=e644]:
+        - button "免费开始使用" [ref=e645] [cursor=pointer]
+        - button "预约演示" [ref=e646] [cursor=pointer]
+      - generic [ref=e647]:
+        - generic [ref=e648]:
+          - img [ref=e649]
+          - text: 免费试用
+        - generic [ref=e651]:
+          - img [ref=e652]
+          - text: 随时取消
+        - generic [ref=e654]:
+          - img [ref=e655]
+          - text: 专业支持
+    - contentinfo [ref=e657]:
+      - generic [ref=e659]:
+        - generic [ref=e660]:
+          - generic [ref=e661]:
+            - img "投标无忧" [ref=e662]
+            - generic [ref=e663]: 投标无忧
+          - paragraph [ref=e664]: 北京中宏安科技发展有限公司 — 咨询行业的数字化赋能专家，为政企客户提供AI智能投标决策系统。
+          - generic [ref=e665]:
+            - generic [ref=e666]:
+              - img "微信公众号" [ref=e667]
+              - text: 微信公众号
+            - generic [ref=e668]:
+              - img "企业微信" [ref=e669]
+              - text: 企业微信
+        - generic [ref=e670]:
+          - heading "产品服务" [level=4] [ref=e671]
+          - list [ref=e672]:
+            - listitem [ref=e673]:
+              - link "首页" [ref=e674] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e675]:
+              - link "核心能力" [ref=e676] [cursor=pointer]:
+                - /url: /solution
+            - listitem [ref=e677]:
+              - link "案例库" [ref=e678] [cursor=pointer]:
+                - /url: /cases
+            - listitem [ref=e679]:
+              - link "价格方案" [ref=e680] [cursor=pointer]:
+                - /url: /pricing
+            - listitem [ref=e681]:
+              - link "私有化部署" [ref=e682] [cursor=pointer]:
+                - /url: /private-deployment
+        - generic [ref=e683]:
+          - heading "合作交流" [level=4] [ref=e684]
+          - list [ref=e685]:
+            - listitem [ref=e686]:
+              - link "招商合作" [ref=e687] [cursor=pointer]:
+                - /url: /partner
+            - listitem [ref=e688]:
+              - link "关于我们" [ref=e689] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e690]:
+              - link "隐私政策" [ref=e691] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e692]:
+              - link "服务条款" [ref=e693] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e694]:
+          - heading "联系我们" [level=4] [ref=e695]
+          - list [ref=e696]:
+            - listitem [ref=e697]:
+              - img [ref=e698]
+              - generic [ref=e700]:
+                - generic [ref=e701]: 400-031-3366
+                - generic [ref=e702]: 咨询电话 周一至周五 9:00-18:00
+            - listitem [ref=e703]:
+              - img [ref=e704]
+              - generic [ref=e706]:
+                - generic [ref=e707]: 132-6328-3881
+                - generic [ref=e708]: 13263283881（周先生）
+            - listitem [ref=e709]:
+              - img [ref=e710]
+              - generic [ref=e713]: stevenzhou0321@163.com
+      - generic [ref=e716]:
+        - generic [ref=e717]:
+          - img [ref=e718]
+          - generic [ref=e721]:
+            - generic [ref=e722]: 总部
+            - generic [ref=e723]: 北京市丰台区南苑路5号
+        - generic [ref=e724]:
+          - img [ref=e725]
+          - generic [ref=e728]:
+            - generic [ref=e729]: 华东分部
+            - generic [ref=e730]: 上海市浦东新区XX路XX号
+        - generic [ref=e731]:
+          - img [ref=e732]
+          - generic [ref=e735]:
+            - generic [ref=e736]: 华南分部
+            - generic [ref=e737]: 深圳市南山区XX路XX号
+        - generic [ref=e738]:
+          - img [ref=e739]
+          - generic [ref=e742]:
+            - generic [ref=e743]: 西南分部
+            - generic [ref=e744]: 成都市高新区XX路XX号
+      - generic [ref=e746]:
+        - paragraph [ref=e747]: © 2026 北京中宏安科技发展有限公司. All rights reserved.
+        - generic [ref=e748]:
+          - generic [ref=e749]: 京ICP备XXXXXXXX号
+          - generic [ref=e750]: ·
+          - generic [ref=e751]: 京公网安备XXXXXXXX号
+  - button [ref=e753] [cursor=pointer]:
+    - img [ref=e754]

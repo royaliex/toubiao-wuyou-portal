@@ -1,0 +1,12 @@
+{
+  "name": "投标无忧 UI 生成器",
+  "id": "bidworry-ui-generator",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": ["https://cdn.tailwindcss.com", "https://fonts.googleapis.com"]
+  },
+  "documentAccess": "dynamic-page"
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>投标无忧 - 智能招投标专家</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              tech: {
+                bg: '#f6f8fb',
+                card: '#ffffff',
+                border: '#e5e9f2',
+                primary: '#2563eb',
+                secondary: '#7c3aed',
+                accent: '#22c55e',
+                text: '#0f172a',
+                muted: '#64748b',
+              }
+            },
+            fontFamily: {
+              sans: ['"Noto Sans SC"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace'],
+            },
+            backgroundImage: {
+              'tech-gradient': 'radial-gradient(circle at 20% 20%, #eef4ff 0%, #f6f8fb 35%, #e9edf7 100%)',
+              'grid-pattern': "url(\"data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0h40v40H0V0zm1 1h38v38H1V1z' fill='%23cbd5e1' fill-opacity='0.22' fill-rule='evenodd'/%3E%3C/svg%3E\")",
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { background-color: #f6f8fb; color: #0f172a; margin: 0; }
+      ::-webkit-scrollbar { width: 6px; height: 6px; }
+      ::-webkit-scrollbar-track { background: #e8edf5; }
+      ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+      ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(15, 23, 42, 0.06);
+        box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+        color: #0f172a;
+      }
+      .glass-panel .text-white { color: #0f172a !important; }
+      .glass-panel .text-slate-400 { color: #94a3b8 !important; }
+      .glass-panel .text-slate-500 { color: #64748b !important; }
+      .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+      
+      .fade-enter-active, .fade-leave-active { transition: opacity 0.3s ease; }
+      .fade-enter-from, .fade-leave-to { opacity: 0; }
+      
+      .scale-enter-active { transition: all 0.3s ease-out; }
+      .scale-enter-from { opacity: 0; transform: scale(0.95); }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- ECharts CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <!-- Export Utils -->
+    <script src="https://unpkg.com/html-docx-js/dist/html-docx.js"></script>
+    <script src="https://unpkg.com/file-saver/dist/FileSaver.min.js"></script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-tech-bg text-tech-text antialiased selection:bg-tech-primary selection:text-white">
+    <div id="app"></div>
+    <script type="module" src="./index.js"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

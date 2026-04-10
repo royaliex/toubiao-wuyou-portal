@@ -1,0 +1,88 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - img [ref=e16]
+          - generic [ref=e18]:
+            - generic [ref=e19]:
+              - heading "全网最强 AI 编标功能 · 即将上线" [level=2] [ref=e20]:
+                - generic [ref=e21]: 全网最强
+                - generic [ref=e23]: AI 编标功能 · 即将上线
+              - generic [ref=e24]: 敬请期待
+            - paragraph [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e28]: 智能分析 · 一键生成 · 精准匹配 · 扫码关注获取最新动态
+        - generic [ref=e29]:
+          - generic [ref=e31]:
+            - img "企业微信" [ref=e32]
+            - generic [ref=e34]: ✨
+          - generic [ref=e35]:
+            - generic [ref=e36]: 扫码关注
+            - generic [ref=e37]: 获取上线通知
+      - generic [ref=e46]:
+        - generic [ref=e47] [cursor=pointer]:
+          - generic [ref=e50]: 🎊
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - heading "🎊 新春特惠 · 新用户专享" [level=2] [ref=e53]:
+                - generic [ref=e54]: 🎊
+                - generic [ref=e55]: 新春特惠 · 新用户专享
+              - generic [ref=e56]: 限时1折
+              - generic [ref=e57]: 新人专属
+            - paragraph [ref=e58]:
+              - img [ref=e59]
+              - generic [ref=e61]: 9.9元抢购10次项目额度 · 活动时间：3月2日-3月9日 · 新用户专享
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - generic [ref=e64]: 原价 ¥99
+            - generic [ref=e65]: ¥9.9
+          - button "立即抢购" [ref=e66] [cursor=pointer]:
+            - img [ref=e67]
+            - generic [ref=e69]: 立即抢购
+            - img [ref=e70]
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - generic [ref=e85]: 🧧
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - heading "老用户福利 · 推荐有礼" [level=2] [ref=e88]:
+                - generic [ref=e89]: 老用户福利 · 推荐有礼
+              - generic [ref=e90]: 推荐得奖励
+            - paragraph [ref=e91]:
+              - img [ref=e92]
+              - generic [ref=e94]: 推荐新用户支付9.9元限时特惠，您获赠2次使用额度 · 推荐越多赚越多 · 活动时间同步为3月2日-3月9日
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]: 推荐1人得
+            - generic [ref=e98]: 2次
+          - button "联系销售" [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - generic [ref=e103]: 联系销售
+            - img [ref=e104]
+    - button "上一个" [ref=e107] [cursor=pointer]:
+      - img [ref=e108]
+    - button "下一个" [ref=e110] [cursor=pointer]:
+      - img [ref=e111]
+    - generic [ref=e113]:
+      - button "切换到横幅1" [ref=e114] [cursor=pointer]
+      - button "切换到横幅2" [ref=e115] [cursor=pointer]
+      - button "切换到横幅3" [ref=e116] [cursor=pointer]
+    - button "关闭" [ref=e117] [cursor=pointer]:
+      - img [ref=e118]
+  - generic [ref=e126]:
+    - generic [ref=e127]:
+      - img [ref=e129]
+      - heading "后台管理系统" [level=1] [ref=e131]
+      - paragraph [ref=e132]: 投标无忧管理平台
+    - generic [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e135]: 账号
+        - textbox "请输入管理员账号" [ref=e136]
+      - generic [ref=e137]:
+        - generic [ref=e138]: 密码
+        - textbox "请输入密码" [ref=e139]
+      - button "登录" [ref=e140] [cursor=pointer]
+    - paragraph [ref=e142]: "默认账号: admin / 密码: admin123"
+  - button [ref=e144] [cursor=pointer]:
+    - img [ref=e145]

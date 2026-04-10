@@ -1,0 +1,453 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - img [ref=e16]
+          - generic [ref=e18]:
+            - generic [ref=e19]:
+              - heading "全网最强 AI 编标功能 · 即将上线" [level=2] [ref=e20]:
+                - generic [ref=e21]: 全网最强
+                - generic [ref=e23]: AI 编标功能 · 即将上线
+              - generic [ref=e24]: 敬请期待
+            - paragraph [ref=e25]:
+              - img [ref=e26]
+              - generic [ref=e28]: 智能分析 · 一键生成 · 精准匹配 · 扫码关注获取最新动态
+        - generic [ref=e29]:
+          - generic [ref=e31]:
+            - img "企业微信" [ref=e32]
+            - generic [ref=e34]: ✨
+          - generic [ref=e35]:
+            - generic [ref=e36]: 扫码关注
+            - generic [ref=e37]: 获取上线通知
+      - generic [ref=e46]:
+        - generic [ref=e47] [cursor=pointer]:
+          - generic [ref=e50]: 🎊
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - heading "🎊 新春特惠 · 新用户专享" [level=2] [ref=e53]:
+                - generic [ref=e54]: 🎊
+                - generic [ref=e55]: 新春特惠 · 新用户专享
+              - generic [ref=e56]: 限时1折
+              - generic [ref=e57]: 新人专属
+            - paragraph [ref=e58]:
+              - img [ref=e59]
+              - generic [ref=e61]: 9.9元抢购10次项目额度 · 活动时间：3月2日-3月9日 · 新用户专享
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - generic [ref=e64]: 原价 ¥99
+            - generic [ref=e65]: ¥9.9
+          - button "立即抢购" [ref=e66] [cursor=pointer]:
+            - img [ref=e67]
+            - generic [ref=e69]: 立即抢购
+            - img [ref=e70]
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - generic [ref=e85]: 🧧
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - heading "老用户福利 · 推荐有礼" [level=2] [ref=e88]:
+                - generic [ref=e89]: 老用户福利 · 推荐有礼
+              - generic [ref=e90]: 推荐得奖励
+            - paragraph [ref=e91]:
+              - img [ref=e92]
+              - generic [ref=e94]: 推荐新用户支付9.9元限时特惠，您获赠2次使用额度 · 推荐越多赚越多 · 活动时间同步为3月2日-3月9日
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - generic [ref=e97]: 推荐1人得
+            - generic [ref=e98]: 2次
+          - button "联系销售" [ref=e99] [cursor=pointer]:
+            - img [ref=e100]
+            - generic [ref=e103]: 联系销售
+            - img [ref=e104]
+    - button "上一个" [ref=e107] [cursor=pointer]:
+      - img [ref=e108]
+    - button "下一个" [ref=e110] [cursor=pointer]:
+      - img [ref=e111]
+    - generic [ref=e113]:
+      - button "切换到横幅1" [ref=e114] [cursor=pointer]
+      - button "切换到横幅2" [ref=e115] [cursor=pointer]
+      - button "切换到横幅3" [ref=e116] [cursor=pointer]
+    - button "关闭" [ref=e117] [cursor=pointer]:
+      - img [ref=e118]
+  - generic [ref=e121]:
+    - navigation [ref=e122]:
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - link "投标无忧 投标无忧" [ref=e125] [cursor=pointer]:
+            - /url: /
+            - img "投标无忧" [ref=e126]
+            - generic [ref=e127]: 投标无忧
+          - generic [ref=e128]:
+            - img [ref=e129]
+            - generic [ref=e131]:
+              - text: 北京大学软件工程
+              - text: 国家工程研究中心
+        - generic [ref=e132]:
+          - link "首页" [ref=e133] [cursor=pointer]:
+            - /url: /
+            - text: 首页
+          - link "核心能力" [ref=e134] [cursor=pointer]:
+            - /url: /solution
+            - text: 核心能力
+          - link "案例库" [ref=e135] [cursor=pointer]:
+            - /url: /cases
+            - text: 案例库
+          - link "价格方案" [ref=e136] [cursor=pointer]:
+            - /url: /pricing
+            - text: 价格方案
+          - link "招商合作" [ref=e138] [cursor=pointer]:
+            - /url: /partner
+            - text: 招商合作
+          - link "关于我们" [ref=e139] [cursor=pointer]:
+            - /url: /about
+            - text: 关于我们
+        - generic [ref=e140]:
+          - button "登录" [ref=e141] [cursor=pointer]
+          - button "免费试用" [ref=e142] [cursor=pointer]
+    - generic [ref=e145]:
+      - heading "选择适合您的投标解决方案" [level=1] [ref=e146]
+      - paragraph [ref=e147]: 从个人到企业，从SaaS到私有化，满足不同规模和安全需求
+      - generic [ref=e148]:
+        - generic [ref=e149]:
+          - img [ref=e150]
+          - generic [ref=e155]:
+            - strong [ref=e156]: 个人/临时
+            - text: → 单次或特惠套餐
+        - generic [ref=e157]:
+          - img [ref=e158]
+          - generic [ref=e162]:
+            - strong [ref=e163]: 企业/高频
+            - text: → 企业会员版
+        - generic [ref=e164]:
+          - img [ref=e165]
+          - generic [ref=e167]:
+            - strong [ref=e168]: 国企/涉密
+            - text: → 私有化部署
+    - generic [ref=e171]:
+      - generic [ref=e173]:
+        - generic [ref=e174]:
+          - heading "单次清标体验" [level=3] [ref=e176]
+          - paragraph [ref=e177]: 适合首次体验用户，快速了解系统功能
+        - generic [ref=e178]:
+          - generic [ref=e179]:
+            - generic [ref=e180]: ¥600
+            - generic [ref=e181]: / 7天
+          - generic [ref=e182]: ≈ ¥600/次
+        - button "立即购买" [ref=e183] [cursor=pointer]
+        - list [ref=e184]:
+          - listitem [ref=e185]:
+            - img [ref=e186]
+            - generic [ref=e188]:
+              - strong [ref=e189]: 1次
+              - text: 检查额度
+          - listitem [ref=e190]:
+            - img [ref=e191]
+            - generic [ref=e193]: 1次清标分析
+          - listitem [ref=e194]:
+            - img [ref=e195]
+            - generic [ref=e197]: 7天有效期
+          - listitem [ref=e198]:
+            - img [ref=e199]
+            - generic [ref=e201]: 基础功能
+        - generic [ref=e202]: 单次
+      - generic [ref=e203]:
+        - generic [ref=e204]:
+          - img [ref=e205]
+          - text: 推荐
+        - generic [ref=e207]:
+          - generic [ref=e208]:
+            - generic [ref=e209]:
+              - heading "企业月度会员" [level=3] [ref=e210]
+              - img [ref=e211]
+            - paragraph [ref=e213]: 适合中小型企业，月度项目需求
+          - generic [ref=e214]:
+            - generic [ref=e215]:
+              - generic [ref=e216]: ¥4,500
+              - generic [ref=e217]: / 30天
+            - generic [ref=e218]: ≈ ¥450/次
+          - button "开通会员" [ref=e219] [cursor=pointer]
+          - list [ref=e220]:
+            - listitem [ref=e221]:
+              - img [ref=e222]
+              - generic [ref=e224]:
+                - strong [ref=e225]: 10次
+                - text: 检查额度
+            - listitem [ref=e226]:
+              - img [ref=e227]
+              - generic [ref=e229]: 10次清标分析
+            - listitem [ref=e230]:
+              - img [ref=e231]
+              - generic [ref=e233]: 30天有效期
+            - listitem [ref=e234]:
+              - img [ref=e235]
+              - generic [ref=e237]: 全部功能
+          - generic [ref=e238]: 月度
+      - generic [ref=e240]:
+        - generic [ref=e241]:
+          - heading "企业年费会员" [level=3] [ref=e243]
+          - paragraph [ref=e244]: 适合大型企业，长期稳定使用
+        - generic [ref=e245]:
+          - generic [ref=e246]:
+            - generic [ref=e247]: ¥25,000
+            - generic [ref=e248]: / 365天
+          - generic [ref=e249]: ≈ ¥500/次
+        - button "立即购买" [ref=e250] [cursor=pointer]
+        - list [ref=e251]:
+          - listitem [ref=e252]:
+            - img [ref=e253]
+            - generic [ref=e255]:
+              - strong [ref=e256]: 50次
+              - text: 检查额度
+          - listitem [ref=e257]:
+            - img [ref=e258]
+            - generic [ref=e260]: 50次清标分析
+          - listitem [ref=e261]:
+            - img [ref=e262]
+            - generic [ref=e264]: 365天有效期
+          - listitem [ref=e265]:
+            - img [ref=e266]
+            - generic [ref=e268]: 全部功能
+        - generic [ref=e269]: 年度
+      - generic [ref=e271]:
+        - generic [ref=e272]:
+          - heading "私有化部署版" [level=3] [ref=e273]
+          - paragraph [ref=e274]: 数据物理隔离，安全可控
+        - generic [ref=e275]:
+          - generic [ref=e276]:
+            - generic [ref=e277]: 498,000
+            - generic [ref=e278]: 元起
+          - generic [ref=e279]: 根据并发数定价
+        - button "咨询方案" [ref=e280] [cursor=pointer]
+        - list [ref=e281]:
+          - listitem [ref=e282]:
+            - img [ref=e283]
+            - strong [ref=e285]: 5并发
+            - text: 许可
+          - listitem [ref=e286]:
+            - img [ref=e287]
+            - text: 数据物理隔离
+          - listitem [ref=e289]:
+            - img [ref=e290]
+            - text: 专属品牌定制
+          - listitem [ref=e292]:
+            - img [ref=e293]
+            - text: 本地服务器部署
+        - generic [ref=e295]: 本地私有化部署
+    - generic [ref=e298]:
+      - generic [ref=e299]:
+        - heading "功能对比" [level=2] [ref=e300]: 功能对比
+        - table [ref=e303]:
+          - rowgroup [ref=e304]:
+            - row "功能 特惠 单次 企业 私有化" [ref=e305]:
+              - columnheader "功能" [ref=e306]
+              - columnheader "特惠" [ref=e307]
+              - columnheader "单次" [ref=e308]
+              - columnheader "企业" [ref=e309]
+              - columnheader "私有化" [ref=e310]
+          - rowgroup [ref=e311]:
+            - row "项目额度 20次 1次 50次/年 不限" [ref=e312]:
+              - cell "项目额度" [ref=e313]
+              - cell "20次" [ref=e314]
+              - cell "1次" [ref=e315]
+              - cell "50次/年" [ref=e316]
+              - cell "不限" [ref=e317]
+            - row "并发数 1 1 1 5+" [ref=e318]:
+              - cell "并发数" [ref=e319]
+              - cell "1" [ref=e320]
+              - cell "1" [ref=e321]
+              - cell "1" [ref=e322]
+              - cell "5+" [ref=e323]
+            - row "标书解析" [ref=e324]:
+              - cell "标书解析" [ref=e325]
+              - cell [ref=e326]:
+                - img [ref=e327]
+              - cell [ref=e329]:
+                - img [ref=e330]
+              - cell [ref=e332]:
+                - img [ref=e333]
+              - cell [ref=e335]:
+                - img [ref=e336]
+            - row "废标条款分析" [ref=e338]:
+              - cell "废标条款分析" [ref=e339]
+              - cell [ref=e340]:
+                - img [ref=e341]
+              - cell [ref=e343]:
+                - img [ref=e344]
+              - cell [ref=e346]:
+                - img [ref=e347]
+              - cell [ref=e349]:
+                - img [ref=e350]
+            - row "历史数据存储" [ref=e352]:
+              - cell "历史数据存储" [ref=e353]
+              - cell [ref=e354]:
+                - img [ref=e355]
+              - cell [ref=e357]:
+                - img [ref=e358]
+              - cell [ref=e361]:
+                - img [ref=e362]
+              - cell [ref=e364]:
+                - img [ref=e365]
+            - row "专属客户经理" [ref=e367]:
+              - cell "专属客户经理" [ref=e368]
+              - cell [ref=e369]:
+                - img [ref=e370]
+              - cell [ref=e373]:
+                - img [ref=e374]
+              - cell [ref=e377]:
+                - img [ref=e378]
+              - cell [ref=e380]:
+                - img [ref=e381]
+            - row "数据物理隔离" [ref=e383]:
+              - cell "数据物理隔离" [ref=e384]
+              - cell [ref=e385]:
+                - img [ref=e386]
+              - cell [ref=e389]:
+                - img [ref=e390]
+              - cell [ref=e393]:
+                - img [ref=e394]
+              - cell [ref=e397]:
+                - img [ref=e398]
+            - row "品牌定制" [ref=e400]:
+              - cell "品牌定制" [ref=e401]
+              - cell [ref=e402]:
+                - img [ref=e403]
+              - cell [ref=e406]:
+                - img [ref=e407]
+              - cell [ref=e410]:
+                - img [ref=e411]
+              - cell [ref=e414]:
+                - img [ref=e415]
+      - generic [ref=e417]:
+        - heading "常见问题" [level=2] [ref=e418]: 常见问题
+        - generic [ref=e420]:
+          - group [ref=e421] [cursor=pointer]:
+            - generic "单次版支持哪些功能？" [ref=e422]:
+              - generic [ref=e423]: 单次版支持哪些功能？
+              - img [ref=e424]
+          - group [ref=e426] [cursor=pointer]:
+            - generic "企业版用完了怎么办？" [ref=e427]:
+              - generic [ref=e428]: 企业版用完了怎么办？
+              - img [ref=e429]
+          - group [ref=e431] [cursor=pointer]:
+            - generic "特惠套餐只能购买一次？" [ref=e432]:
+              - generic [ref=e433]: 特惠套餐只能购买一次？
+              - img [ref=e434]
+          - group [ref=e436] [cursor=pointer]:
+            - generic "私有化部署需要多长时间？" [ref=e437]:
+              - generic [ref=e438]: 私有化部署需要多长时间？
+              - img [ref=e439]
+          - group [ref=e441] [cursor=pointer]:
+            - generic "是否支持发票和合同？" [ref=e442]:
+              - generic [ref=e443]: 是否支持发票和合同？
+              - img [ref=e444]
+    - generic [ref=e446]:
+      - generic [ref=e447]:
+        - generic [ref=e448]:
+          - heading "准备好提升中标率了吗？" [level=2] [ref=e449]
+          - paragraph [ref=e450]: 立即选择方案，让 AI 成为您的投标专家
+        - generic [ref=e451]:
+          - button "查看方案" [ref=e452] [cursor=pointer]
+          - button "联系销售" [ref=e453] [cursor=pointer]
+      - generic [ref=e454]:
+        - generic [ref=e455]:
+          - img [ref=e456]
+          - text: 30天无理由退款
+        - generic [ref=e458]:
+          - img [ref=e459]
+          - text: 7×24技术支持
+        - generic [ref=e461]:
+          - img [ref=e462]
+          - text: 数据安全保障
+    - contentinfo [ref=e464]:
+      - generic [ref=e466]:
+        - generic [ref=e467]:
+          - generic [ref=e468]:
+            - img "投标无忧" [ref=e469]
+            - generic [ref=e470]: 投标无忧
+          - paragraph [ref=e471]: 北京中宏安科技发展有限公司 — 咨询行业的数字化赋能专家，为政企客户提供AI智能投标决策系统。
+          - generic [ref=e472]:
+            - generic [ref=e473]:
+              - img "微信公众号" [ref=e474]
+              - text: 微信公众号
+            - generic [ref=e475]:
+              - img "企业微信" [ref=e476]
+              - text: 企业微信
+        - generic [ref=e477]:
+          - heading "产品服务" [level=4] [ref=e478]
+          - list [ref=e479]:
+            - listitem [ref=e480]:
+              - link "首页" [ref=e481] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e482]:
+              - link "核心能力" [ref=e483] [cursor=pointer]:
+                - /url: /solution
+            - listitem [ref=e484]:
+              - link "案例库" [ref=e485] [cursor=pointer]:
+                - /url: /cases
+            - listitem [ref=e486]:
+              - link "价格方案" [ref=e487] [cursor=pointer]:
+                - /url: /pricing
+            - listitem [ref=e488]:
+              - link "私有化部署" [ref=e489] [cursor=pointer]:
+                - /url: /private-deployment
+        - generic [ref=e490]:
+          - heading "合作交流" [level=4] [ref=e491]
+          - list [ref=e492]:
+            - listitem [ref=e493]:
+              - link "招商合作" [ref=e494] [cursor=pointer]:
+                - /url: /partner
+            - listitem [ref=e495]:
+              - link "关于我们" [ref=e496] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e497]:
+              - link "隐私政策" [ref=e498] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e499]:
+              - link "服务条款" [ref=e500] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e501]:
+          - heading "联系我们" [level=4] [ref=e502]
+          - list [ref=e503]:
+            - listitem [ref=e504]:
+              - img [ref=e505]
+              - generic [ref=e507]:
+                - generic [ref=e508]: 400-031-3366
+                - generic [ref=e509]: 咨询电话 周一至周五 9:00-18:00
+            - listitem [ref=e510]:
+              - img [ref=e511]
+              - generic [ref=e513]:
+                - generic [ref=e514]: 132-6328-3881
+                - generic [ref=e515]: 13263283881（周先生）
+            - listitem [ref=e516]:
+              - img [ref=e517]
+              - generic [ref=e520]: stevenzhou0321@163.com
+      - generic [ref=e523]:
+        - generic [ref=e524]:
+          - img [ref=e525]
+          - generic [ref=e528]:
+            - generic [ref=e529]: 总部
+            - generic [ref=e530]: 北京市丰台区南苑路5号
+        - generic [ref=e531]:
+          - img [ref=e532]
+          - generic [ref=e535]:
+            - generic [ref=e536]: 华东分部
+            - generic [ref=e537]: 上海市浦东新区XX路XX号
+        - generic [ref=e538]:
+          - img [ref=e539]
+          - generic [ref=e542]:
+            - generic [ref=e543]: 华南分部
+            - generic [ref=e544]: 深圳市南山区XX路XX号
+        - generic [ref=e545]:
+          - img [ref=e546]
+          - generic [ref=e549]:
+            - generic [ref=e550]: 西南分部
+            - generic [ref=e551]: 成都市高新区XX路XX号
+      - generic [ref=e553]:
+        - paragraph [ref=e554]: © 2026 北京中宏安科技发展有限公司. All rights reserved.
+        - generic [ref=e555]:
+          - generic [ref=e556]: 京ICP备XXXXXXXX号
+          - generic [ref=e557]: ·
+          - generic [ref=e558]: 京公网安备XXXXXXXX号
+  - button [ref=e560] [cursor=pointer]:
+    - img [ref=e561]

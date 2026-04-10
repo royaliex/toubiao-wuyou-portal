@@ -1,0 +1,75 @@
+- generic [active]:
+  - generic:
+    - generic [ref=e1]:
+      - generic [ref=e2]:
+        - generic [ref=e11]:
+          - generic [ref=e12]:
+            - img [ref=e14]
+            - generic [ref=e16]:
+              - generic [ref=e17]:
+                - heading "全网最强 AI 编标功能 · 即将上线" [level=2] [ref=e18]:
+                  - generic [ref=e19]: 全网最强
+                  - generic [ref=e21]: AI 编标功能 · 即将上线
+                - generic [ref=e22]: 敬请期待
+              - paragraph [ref=e23]:
+                - img [ref=e24]
+                - generic [ref=e26]: 智能分析 · 一键生成 · 精准匹配 · 扫码关注获取最新动态
+          - generic [ref=e27]:
+            - generic [ref=e29]:
+              - img "企业微信" [ref=e30]
+              - generic [ref=e32]: ✨
+            - generic [ref=e33]:
+              - generic [ref=e34]: 扫码关注
+              - generic [ref=e35]: 获取上线通知
+        - generic [ref=e44]:
+          - generic [ref=e45] [cursor=pointer]:
+            - generic [ref=e48]: 🎊
+            - generic [ref=e49]:
+              - generic [ref=e50]:
+                - heading "🎊 新春特惠 · 新用户专享" [level=2] [ref=e51]:
+                  - generic [ref=e52]: 🎊
+                  - generic [ref=e53]: 新春特惠 · 新用户专享
+                - generic [ref=e54]: 限时1折
+                - generic [ref=e55]: 新人专属
+              - paragraph [ref=e56]:
+                - img [ref=e57]
+                - generic [ref=e59]: 9.9元抢购10次项目额度 · 活动时间：3月2日-3月9日 · 新用户专享
+          - generic [ref=e60]:
+            - generic [ref=e61]:
+              - generic [ref=e62]: 原价 ¥99
+              - generic [ref=e63]: ¥9.9
+            - button "立即抢购" [ref=e64] [cursor=pointer]:
+              - img [ref=e65]
+              - generic [ref=e67]: 立即抢购
+              - img [ref=e68]
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - generic [ref=e83]: 🧧
+            - generic [ref=e84]:
+              - generic [ref=e85]:
+                - heading "老用户福利 · 推荐有礼" [level=2] [ref=e86]:
+                  - generic [ref=e87]: 老用户福利 · 推荐有礼
+                - generic [ref=e88]: 推荐得奖励
+              - paragraph [ref=e89]:
+                - img [ref=e90]
+                - generic [ref=e92]: 推荐新用户支付9.9元限时特惠，您获赠2次使用额度 · 推荐越多赚越多 · 活动时间同步为3月2日-3月9日
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - generic [ref=e95]: 推荐1人得
+              - generic [ref=e96]: 2次
+            - button "联系销售" [ref=e97] [cursor=pointer]:
+              - img [ref=e98]
+              - generic [ref=e101]: 联系销售
+              - img [ref=e102]
+      - button "上一个" [ref=e105] [cursor=pointer]:
+        - img [ref=e106]
+      - button "下一个" [ref=e108] [cursor=pointer]:
+        - img [ref=e109]
+      - generic [ref=e111]:
+        - button "切换到横幅1" [ref=e112] [cursor=pointer]
+        - button "切换到横幅2" [ref=e113] [cursor=pointer]
+        - button "切换到横幅3" [ref=e114] [cursor=pointer]
+      - button "关闭" [ref=e115] [cursor=pointer]:
+        - img [ref=e116]
+    - button [ref=e120] [cursor=pointer]:
+      - img [ref=e121]
